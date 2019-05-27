@@ -1,0 +1,7 @@
+Welcome to the TEST-OF-METTLE wiki!
+
+_**A Test of Mettle (ATOM)**_ is a massively pultiplayer online role-playing game ([Massively Multiplayer Online Role-playing Game (MMORPG) are a combination of role-playing video games and massively multiplayer online games in which a very large number of players interact with one another within a virtual world.](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game)) currently in development by BIOSPHERE Studios.  It is the first game set in the BIOSPHERE Resorts fantasy universe.  Test of Mettle takes place within BIOSPHERE Resorts on Earth, and throughout the Milky Way Galaxy.  The game was announced in 2019, and is currently in production with the in-house Alpha and open Founder's Beta planned for late 2019, and a release date set for early 2020.  
+
+Test of Mettle is set to become a solution to the international job crisis with its copyrighted virtual and physical world entertainment education training experiences where leveling-up is recognized, rewarded and sponsored for travel to any BIOSPHERE Resort to compete in the physical world.  As members level-up they trigger "Milestone Minting" - a mechanism that creates gold/silver, digital, and other types of assets that are insured and securitized where members may leverage the value in due course, once that particular milestone is reached.  
+
+BIOSPHERE Resorts and the Test of Mettle addresses all 17 UN Sustainable Development Goals, making it the ultimate Sustainable Impact Investment.
